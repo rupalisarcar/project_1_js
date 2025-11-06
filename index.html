@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz@0,14..32;1,14..32&display=swap" rel="stylesheet">
+    <title>Document</title>
+</head>
+<body>
+    
+    <h3>New Employees</h3>
+    <div id="formAdd">
+        <form method="post" action="/">
+            <div class="employeeForm">
+                <div>
+                    <label>Enter Name</label><br />
+                    <input type="text" id="name" />
+                </div>
+
+                <div>
+                    <label>Enter Profession</label><br />
+                    <input type="text" id="profession"/>
+                </div>
+
+                <div>
+                    <label>Enter Age</label><br />
+                    <input type="number" id="age" />
+                </div>
+            </div>
+
+            <button id="addEmployee">Add User</button>
+        </form>
+    </div>
+    <p id="successMsg"></p>
+    <p id="wrongMsg"></p>
+    <div id="employeeList">
+        <h3>Added Employees</h3>
+        <p id="employeeCount">You have 0 employees</p>
+        <div id="employee">
+        </div>
+    </div>
+    <script type="text/javascript" src="./script.js"></script>
+</body>
+</html>
